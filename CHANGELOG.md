@@ -3,7 +3,26 @@
 BandwidthBuddy shows where your drives are plugged in, how fast each
 offload route is, and how to cable the cart.
 
-## 0.2.1 — 2026-11-18
+## 0.2.2 — 2026-12-08
+
+### Changed
+- **The Silverstack plan is written for Silverstack 9.** It described the
+  Offload Wizard, with its Cascading Copy checkbox and 1st and 2nd Run,
+  which Silverstack XT and Lab 9 replaced with the workflow configuration
+  window. The plan now gives the steps for that window: a Backup activity
+  with its destinations, and for a cascading copy a second Backup nested
+  under the first. Settings use the names Silverstack 9 shows: Checksum
+  (XXH64 or MD5), Verify, Job execution, and the MHL type and history
+  chain.
+
+### Added
+- **Volume settings.** Silverstack 9 decides how many tasks run at once
+  from limits on each drive, set in the Jobs tab. The plan now lists Max
+  Reading and Max Writing for every card and drive, and whether the drive
+  a cascading copy reads from should allow reading and writing at the same
+  time. That last choice comes from the ports: a drive that shares a
+  cable with the drives it feeds is set to one or the other.
+
 
 ### Fixed
 - **Sidebar names.** The screen list down the left showed only icons;

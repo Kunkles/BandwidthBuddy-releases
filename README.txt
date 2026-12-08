@@ -4,7 +4,7 @@ BandwidthBuddy
 Shows where your drives are really plugged in, how fast each offload
 route is, and how to cable the cart for the fastest offload.
 
-Version 0.2.1. Newest download:
+Version 0.2.2. Newest download:
 https://github.com/Kunkles/BandwidthBuddy-releases/releases/latest
 
 
@@ -54,8 +54,10 @@ Results & Advice
   press Rescan, run the tests again, and the two runs are compared.
 
 Silverstack Plan
-  A rundown for the Offload Wizard built from your numbers. Setting
-  names follow Pomfort's documentation; check them against your version.
+  A rundown for Silverstack XT / Lab 9 built from your numbers: the
+  Backup activities to build in the workflow configuration window, and
+  the Max Reading / Max Writing limits to set on each drive in the Jobs
+  tab. Labels follow Silverstack 9; check them against your version.
 
 
 GOOD TO KNOW
