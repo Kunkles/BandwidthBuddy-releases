@@ -112,6 +112,35 @@ names belong to their owners. No affiliation or endorsement.
 BandwidthBuddy shows where your drives are plugged in, how fast each
 offload route is, and how to cable the cart.
 
+### 0.2.3 — 2026-12-08
+
+#### Fixed
+- **Offload times were about half the real ones.** They counted the copy
+  and stopped. With Verify set to Destinations + Source, Silverstack then
+  reads the card and every copy back, and the card stays in the reader
+  until that passes. Every time in the Silverstack plan now includes that
+  pass and says how it splits: minutes copying, minutes verifying.
+- With MD5 required, times are held to the speed of one MD5 stream on
+  this Mac, which is slower than most of the drives.
+- With no card reader connected, the plan assumed a 3 GB/s card, which no
+  common card reaches. It now assumes 1.5 GB/s.
+
+#### Changed
+- **Max Reading and Max Writing follow the drive's speed.** Every drive
+  was given 1 and 1. A drive faster than a card has speed left over that
+  a second offload can use, so the limits are now the drive's speed
+  divided by what one task moves (one card, or one MD5 stream), rounded
+  up, to a most of 8. Hard drives stay at 1. Each drive's write and read
+  speed is shown beside its limits, marked measured or estimated.
+- **Several card readers.** With two or more cards connected, the plan
+  sizes everything for the cards coming off together. A drive that can't
+  keep up with all of them goes in the nested Backup, so the later cards
+  don't queue behind it. Two new times are shown: when the last card is
+  released, and when every copy of every card is finished. If the slow
+  drives are on separate ports, the plan says to fill them in one pass
+  instead of one at a time.
+- A plan with one destination is called a single-destination backup.
+
 ### 0.2.2 — 2026-12-08
 
 #### Changed
